@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopKart - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">ShopKart <span>Plus</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>All Products</h2>
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search by name...">
+            <select id="category">
+                <option value="All">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+            </select>
+        </div>
+        <div id="products-list" class="grid"></div>
+    </main>
+
+    <footer>&copy; 2026 ShopKart</footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products-page.js"></script>
+</body>
+</html>
